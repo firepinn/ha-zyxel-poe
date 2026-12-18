@@ -9,7 +9,7 @@
   "documentation": "https://github.com/firepinn/ha-zyxel-poe",
   "integration_type": "hub",
   "iot_class": "local_polling",
-  "issue_tracker": "https://github.comfirepinn/ha-zyxel-poe/issues",
+  "issue_tracker": "https://github.com/firepinn/ha-zyxel-poe/issues",
   "requirements": [],
-  "version": "v0.5"
+  "version": "v0.7"
 }

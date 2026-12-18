@@ -71,6 +71,11 @@ class PoePowerSwitchEntity(CoordinatorEntity, SwitchEntity):
             }
         )
 
+    @property
+    def icon(self) -> str:
+        """Return the icon."""
+        return "mdi:ethernet" if self.is_on else "mdi:ethernet-off"
+
     async def async_turn_on(self):
         _LOGGER.debug(f"Turning on switch {self.coordinator_context}")
         self.coordinator.set_port_state(self.coordinator_context, STATE_ON)

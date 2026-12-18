@@ -14,6 +14,13 @@ Tested with:
 - ZyXEL GS1200-5HP v2
 - ZyXEL GS1200-8HP v2
 
+Not supported: Zyxel GS1900 series switches with the new web interface (firmware
+V2.80(AAH\*) and later, e.g. the GS1900-8HP from #4). They use a completely
+different API (`cgi-bin/dispatcher.cgi` with a two-step login instead of
+`login.cgi` and the `*.js` data files), so this plugin cannot drive them.
+Use https://github.com/lukas-hetzenecker/home-assistant-zyxel-poe for those
+models instead, it is tested with the GS1900-8HP, GS1900-10HP and GS1900-24EP.
+
 
 ## What works now?
 
